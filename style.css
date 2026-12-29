@@ -7,3 +7,42 @@
 .whatsapp-link {
   margin-top: 13px;
 }
+
+.navbar {
+    background: black;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+button {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    button {
+        display: block;
+    }
+
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+    }
+
+    .navbar ul.show {
+        display: flex;
+    }
+}
